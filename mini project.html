@@ -1,0 +1,513 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthCare Plus</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f7ff;
+    color: #34304d;
+}
+
+/* HEADER */
+header {
+    background: #fff;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px #ddd9ef;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #6546c5;
+}
+
+.logo span {
+    color: #19b8b0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #45405c;
+    margin-left: 22px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #19aaa6;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg,#e9e3ff,#d9f8f5);
+    padding: 75px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    color: #5638aa;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #5c5872;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero img {
+    width: 48%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #b9acd9;
+}
+
+.btn {
+    background: #7152ce;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #19aaa6;
+}
+
+/* SECTION TITLES */
+section {
+    padding: 65px 7%;
+}
+
+.title {
+    text-align: center;
+    color: #5638aa;
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #77728b;
+    margin-bottom: 40px;
+}
+
+/* CATEGORIES */
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+    gap: 22px;
+}
+
+.category {
+    background: white;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px #e4dff1;
+    transition: .3s;
+}
+
+.category:hover {
+    transform: translateY(-8px);
+    background: #e5faf7;
+}
+
+.category img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.category h3 {
+    color: #6045bd;
+    margin-top: 15px;
+}
+
+/* HEALTHCARE IMAGE GALLERY */
+.gallery {
+    background: #eeeaff;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px #cfc6e6;
+    transition: .3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* BLOG */
+.articles {
+    background: #f1fbfa;
+}
+
+.blog-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 25px;
+}
+
+.blog-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #dce9e7;
+    transition: .3s;
+}
+
+.blog-card:hover {
+    transform: translateY(-7px);
+}
+
+.blog-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.blog-info {
+    padding: 22px;
+}
+
+.blog-info h3 {
+    color: #6348bd;
+    margin-bottom: 12px;
+}
+
+.blog-info p {
+    color: #716c82;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.read {
+    color: #14a69e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about img {
+    width: 45%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+.about h2 {
+    color: #5638aa;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.9;
+    color: #69647c;
+}
+
+/* HEALTH TIPS */
+.tips {
+    background: linear-gradient(120deg,#e5e0ff,#d9f8f3);
+    text-align: center;
+}
+
+.tips ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2.4;
+    color: #51466f;
+    font-size: 17px;
+}
+
+/* FOOTER */
+footer {
+    background: #34245f;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+footer p {
+    color: #ddd7f3;
+    margin: 12px;
+}
+
+footer a {
+    color: #70e1d5;
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero,.about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero img,.about img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">HealthCare<span>+</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#articles">Articles</a>
+        <a href="#about">About</a>
+        <a href="#tips">Health Tips</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>Your Health, Our Priority!</h1>
+        <p>
+            Discover trusted healthcare information,
+            medical awareness, healthy lifestyle guidance,
+            nutrition tips and disease prevention.
+            Knowledge is the first step towards good health.
+        </p>
+        <a href="#articles" class="btn">Explore Health Information</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1000"
+    alt="Doctors providing healthcare">
+</div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+    <h2 class="title">Healthcare Categories</h2>
+    <p class="subtitle">Explore important healthcare topics</p>
+
+    <div class="categories">
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=300" alt="Heart health">
+            <h3>Heart Health</h3>
+        </div>
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=300" alt="Mental health">
+            <h3>Mental Health</h3>
+        </div>
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=300" alt="Nutrition">
+            <h3>Nutrition</h3>
+        </div>
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=300" alt="Fitness">
+            <h3>Fitness</h3>
+        </div>
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=300" alt="Medical care">
+            <h3>Medical Care</h3>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+    <h2 class="title">Healthcare Image Gallery</h2>
+    <p class="subtitle">A closer look at healthcare and medical services</p>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?w=700" alt="Medical professional">
+        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=700" alt="Healthcare professional">
+        <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=700" alt="Hospital">
+        <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=700" alt="Medical team">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=700" alt="Medical consultation">
+        <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=700" alt="Doctor consultation">
+    </div>
+</section>
+
+<!-- ARTICLES -->
+<section class="articles" id="articles">
+    <h2 class="title">Latest Healthcare Information</h2>
+    <p class="subtitle">Read and learn about health and wellness</p>
+
+    <div class="blog-container">
+
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700" alt="Healthy food">
+            <div class="blog-info">
+                <h3>Importance of Healthy Food</h3>
+                <p>Learn about balanced nutrition and how healthy food supports your body.</p>
+                <a href="#tips" class="read">Read More →</a>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700" alt="Exercise">
+            <div class="blog-info">
+                <h3>Benefits of Exercise</h3>
+                <p>Discover how regular physical activity supports physical and mental wellbeing.</p>
+                <a href="#tips" class="read">Read More →</a>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=700" alt="Medical checkup">
+            <div class="blog-info">
+                <h3>Regular Health Checkups</h3>
+                <p>Understand why routine medical checkups are important for preventive care.</p>
+                <a href="#tips" class="read">Read More →</a>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=700" alt="Doctors">
+            <div class="blog-info">
+                <h3>Role of Doctors</h3>
+                <p>Learn how healthcare professionals help people maintain their health.</p>
+                <a href="#tips" class="read">Read More →</a>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700" alt="Healthy lifestyle">
+            <div class="blog-info">
+                <h3>Healthy Lifestyle</h3>
+                <p>Explore everyday habits that support long-term health and wellbeing.</p>
+                <a href="#tips" class="read">Read More →</a>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://images.unsplash.com/photo-1576091160501-bbe57469278b?w=700" alt="Medical research">
+            <div class="blog-info">
+                <h3>Medical Awareness</h3>
+                <p>Understand the importance of health education and disease awareness.</p>
+                <a href="#tips" class="read">Read More →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=900" alt="Healthcare team">
+
+    <div>
+        <h2>About HealthCare Plus</h2>
+        <p>
+            HealthCare Plus is an educational healthcare
+            information website. It provides useful information
+            about medical awareness, nutrition, fitness,
+            disease prevention and healthy living.
+            Our mission is to make healthcare knowledge
+            simple and accessible to everyone.
+        </p>
+    </div>
+</section>
+
+<!-- TIPS -->
+<section class="tips" id="tips">
+    <h2 class="title">Daily Health Tips</h2>
+    <p class="subtitle">Small healthy habits make a big difference</p>
+
+    <ul>
+        <li>Drink enough water every day.</li>
+        <li>Eat a variety of nutritious foods.</li>
+        <li>Stay physically active.</li>
+        <li>Get sufficient sleep.</li>
+        <li>Maintain personal hygiene.</li>
+        <li>Schedule regular health checkups.</li>
+        <li>Seek professional advice when needed.</li>
+    </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2>HealthCare Plus</h2>
+    <p>Your Trusted Healthcare Information Website</p>
+    <p>
+        <a href="#home">Home</a> |
+        <a href="#categories">Categories</a> |
+        <a href="#gallery">Gallery</a> |
+        <a href="#about">About</a>
+    </p>
+    <p>© 2026 HealthCare Plus. All Rights Reserved.</p>
+    <p>Educational information only. Not a substitute for professional medical advice.</p>
+</footer>
+
+</body>
+</html>
